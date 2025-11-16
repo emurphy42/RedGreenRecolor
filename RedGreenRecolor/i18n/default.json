@@ -1,0 +1,8 @@
+{
+  "Options_Intro_Name": "Settings may go above 100 or below 0",
+  "Options_High_Name": "Color weight when bar is high",
+  "Options_Low_Name": "Color weight when bar is low",
+  "Options_Red_Name": "Red",
+  "Options_Green_Name": "Green",
+  "Options_Blue_Name": "Blue"
+}

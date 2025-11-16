@@ -1,0 +1,10 @@
+{
+  "Name": "Red Green Recolor",
+  "Author": "John Peters (you know, the farmer?)",
+  "Version": "1.0.0",
+  "Description": "Recolors red-to-green bars.",
+  "UniqueID": "JohnPeters.RedGreenRecolor",
+  "EntryDll": "RedGreenRecolor.dll",
+  "MinimumApiVersion": "3.0.0",
+  "UpdateKeys": [ "Nexus:39397" ]
+}
